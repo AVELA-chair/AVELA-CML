@@ -37,10 +37,10 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		164721A329145EF300ACB4FA /* CoMLApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CoMLApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		164721A329145EF300ACB4FA /* ImageCMLApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageCMLApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		164721C329145F3C00ACB4FA /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
-		5555E8372F9043F700E064C2 /* CoMLAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CoMLAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		B50754C12EEB846F00F6B09D /* CoMLTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CoMLTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5555E8372F9043F700E064C2 /* ImageCMLAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ImageCMLAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B50754C12EEB846F00F6B09D /* ImageCMLTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ImageCMLTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -49,7 +49,7 @@
 			membershipExceptions = (
 				"Components/ProjectsGallery/Tests/XCUIApplication+Projects.swift",
 			);
-			target = 5555E8362F9043F700E064C2 /* CoMLAppUITests */;
+			target = 5555E8362F9043F700E064C2 /* ImageCMLAppUITests */;
 		};
 		B50754CB2EEB84A800F6B09D /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -112,7 +112,7 @@
 				StorageServices/SampleStorageService/Tests/SampleStorageServiceTests.swift,
 				TestConfiguration.swift,
 			);
-			target = 164721A229145EF300ACB4FA /* CoMLApp */;
+			target = 164721A229145EF300ACB4FA /* ImageCMLApp */;
 		};
 		B50754CD2EEB84AC00F6B09D /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -159,15 +159,15 @@
 				StorageServices/SampleStorageService/Tests/SampleStorageServiceTests.swift,
 				TestConfiguration.swift,
 			);
-			target = B50754C02EEB846F00F6B09D /* CoMLTests */;
+			target = B50754C02EEB846F00F6B09D /* ImageCMLTests */;
 		};
 		B50755092EEB896D00F6B09D /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				"CoMLApp-Info.plist",
+				"ImageCMLApp-Info.plist",
 				Info.plist,
 			);
-			target = 164721A229145EF300ACB4FA /* CoMLApp */;
+			target = 164721A229145EF300ACB4FA /* ImageCMLApp */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -219,9 +219,9 @@
 		164721A429145EF300ACB4FA /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				164721A329145EF300ACB4FA /* CoMLApp.app */,
-				B50754C12EEB846F00F6B09D /* CoMLTests.xctest */,
-				5555E8372F9043F700E064C2 /* CoMLAppUITests.xctest */,
+				164721A329145EF300ACB4FA /* ImageCMLApp.app */,
+				B50754C12EEB846F00F6B09D /* ImageCMLTests.xctest */,
+				5555E8372F9043F700E064C2 /* ImageCMLAppUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -236,9 +236,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		164721A229145EF300ACB4FA /* CoMLApp */ = {
+		164721A229145EF300ACB4FA /* ImageCMLApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 164721B129145EF400ACB4FA /* Build configuration list for PBXNativeTarget "CoMLApp" */;
+			buildConfigurationList = 164721B129145EF400ACB4FA /* Build configuration list for PBXNativeTarget "ImageCMLApp" */;
 			buildPhases = (
 				1647219F29145EF300ACB4FA /* Sources */,
 				164721A029145EF300ACB4FA /* Frameworks */,
@@ -254,16 +254,16 @@
 				B50755042EEB896D00F6B09D /* Supporting Files */,
 				B507550C2EEB898C00F6B09D /* Preview Content */,
 			);
-			name = CoMLApp;
+			name = ImageCMLApp;
 			packageProductDependencies = (
 			);
 			productName = CoML;
-			productReference = 164721A329145EF300ACB4FA /* CoMLApp.app */;
+			productReference = 164721A329145EF300ACB4FA /* ImageCMLApp.app */;
 			productType = "com.apple.product-type.application";
 		};
-		5555E8362F9043F700E064C2 /* CoMLAppUITests */ = {
+		5555E8362F9043F700E064C2 /* ImageCMLAppUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5555E83D2F9043F700E064C2 /* Build configuration list for PBXNativeTarget "CoMLAppUITests" */;
+			buildConfigurationList = 5555E83D2F9043F700E064C2 /* Build configuration list for PBXNativeTarget "ImageCMLAppUITests" */;
 			buildPhases = (
 				5555E8332F9043F700E064C2 /* Sources */,
 				5555E8342F9043F700E064C2 /* Frameworks */,
@@ -277,16 +277,16 @@
 			fileSystemSynchronizedGroups = (
 				5555E8382F9043F700E064C2 /* CoMLAppUITests */,
 			);
-			name = CoMLAppUITests;
+			name = ImageCMLAppUITests;
 			packageProductDependencies = (
 			);
 			productName = CoMLAppUITests;
-			productReference = 5555E8372F9043F700E064C2 /* CoMLAppUITests.xctest */;
+			productReference = 5555E8372F9043F700E064C2 /* ImageCMLAppUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
-		B50754C02EEB846F00F6B09D /* CoMLTests */ = {
+		B50754C02EEB846F00F6B09D /* ImageCMLTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = B50754C72EEB846F00F6B09D /* Build configuration list for PBXNativeTarget "CoMLTests" */;
+			buildConfigurationList = B50754C72EEB846F00F6B09D /* Build configuration list for PBXNativeTarget "ImageCMLTests" */;
 			buildPhases = (
 				B50754BD2EEB846F00F6B09D /* Sources */,
 				B50754BE2EEB846F00F6B09D /* Frameworks */,
@@ -297,11 +297,11 @@
 			dependencies = (
 				B50754C62EEB846F00F6B09D /* PBXTargetDependency */,
 			);
-			name = CoMLTests;
+			name = ImageCMLTests;
 			packageProductDependencies = (
 			);
 			productName = CoMLTests;
-			productReference = B50754C12EEB846F00F6B09D /* CoMLTests.xctest */;
+			productReference = B50754C12EEB846F00F6B09D /* ImageCMLTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
@@ -327,7 +327,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 1647219E29145EF300ACB4FA /* Build configuration list for PBXProject "CoML" */;
+			buildConfigurationList = 1647219E29145EF300ACB4FA /* Build configuration list for PBXProject "ImageCML" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -359,9 +359,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				164721A229145EF300ACB4FA /* CoMLApp */,
-				B50754C02EEB846F00F6B09D /* CoMLTests */,
-				5555E8362F9043F700E064C2 /* CoMLAppUITests */,
+				164721A229145EF300ACB4FA /* ImageCMLApp */,
+				B50754C02EEB846F00F6B09D /* ImageCMLTests */,
+				5555E8362F9043F700E064C2 /* ImageCMLAppUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -417,12 +417,12 @@
 /* Begin PBXTargetDependency section */
 		5555E83C2F9043F700E064C2 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 164721A229145EF300ACB4FA /* CoMLApp */;
+			target = 164721A229145EF300ACB4FA /* ImageCMLApp */;
 			targetProxy = 5555E83B2F9043F700E064C2 /* PBXContainerItemProxy */;
 		};
 		B50754C62EEB846F00F6B09D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 164721A229145EF300ACB4FA /* CoMLApp */;
+			target = 164721A229145EF300ACB4FA /* ImageCMLApp */;
 			targetProxy = B50754C52EEB846F00F6B09D /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -534,15 +534,16 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = YES;
-				CODE_SIGN_ENTITLEMENTS = "Supporting Files/CoMLApp.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Supporting Files/ImageCMLApp.entitlements";
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = "$(MARKETING_VERSION).9999.Debug";
 				DEVELOPMENT_ASSET_PATHS = "\"Preview Content\"";
-				DEVELOPMENT_TEAM = V27HJX4NAB;
+				DEVELOPMENT_TEAM = CK9BTV842C;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "Supporting Files/CoMLApp-Info.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = "Supporting Files/ImageCMLApp-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "AVELA CML";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_NSCameraUsageDescription = "This lets you take photos to train a machine learning model.";
@@ -553,8 +554,8 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.8;
-				PRODUCT_BUNDLE_IDENTIFIER = com.AVELA.CML;
+				MARKETING_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = CML;
 				PRODUCT_NAME = "${TARGET_NAME}";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -570,15 +571,16 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = YES;
-				CODE_SIGN_ENTITLEMENTS = "Supporting Files/CoMLApp.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Supporting Files/ImageCMLApp.entitlements";
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = "$(MARKETING_VERSION).$(RC_ProjectSourceVersion).$(RC_ProjectBuildVersion)";
+				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Preview Content\"";
-				DEVELOPMENT_TEAM = V27HJX4NAB;
+				DEVELOPMENT_TEAM = CK9BTV842C;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "Supporting Files/CoMLApp-Info.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = "Supporting Files/ImageCMLApp-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "AVELA CML";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_NSCameraUsageDescription = "This lets you take photos to train a machine learning model.";
@@ -589,8 +591,8 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.8;
-				PRODUCT_BUNDLE_IDENTIFIER = com.AVELA.CML;
+				MARKETING_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = CML;
 				PRODUCT_NAME = "${TARGET_NAME}";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -718,7 +720,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CoMLApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CoMLApp";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ImageCMLApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ImageCMLApp";
 			};
 			name = Debug;
 		};
@@ -755,7 +757,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CoMLApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CoMLApp";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ImageCMLApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ImageCMLApp";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -763,7 +765,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		1647219E29145EF300ACB4FA /* Build configuration list for PBXProject "CoML" */ = {
+		1647219E29145EF300ACB4FA /* Build configuration list for PBXProject "ImageCML" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				164721AF29145EF400ACB4FA /* Debug */,
@@ -772,7 +774,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		164721B129145EF400ACB4FA /* Build configuration list for PBXNativeTarget "CoMLApp" */ = {
+		164721B129145EF400ACB4FA /* Build configuration list for PBXNativeTarget "ImageCMLApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				164721B229145EF400ACB4FA /* Debug */,
@@ -781,7 +783,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		5555E83D2F9043F700E064C2 /* Build configuration list for PBXNativeTarget "CoMLAppUITests" */ = {
+		5555E83D2F9043F700E064C2 /* Build configuration list for PBXNativeTarget "ImageCMLAppUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5555E83E2F9043F700E064C2 /* Debug */,
@@ -790,7 +792,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		B50754C72EEB846F00F6B09D /* Build configuration list for PBXNativeTarget "CoMLTests" */ = {
+		B50754C72EEB846F00F6B09D /* Build configuration list for PBXNativeTarget "ImageCMLTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				B50754C82EEB846F00F6B09D /* Debug */,
