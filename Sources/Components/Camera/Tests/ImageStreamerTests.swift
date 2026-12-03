@@ -1,7 +1,7 @@
 // Copyright 2026 Apple Inc. All rights reserved.
 
 import Foundation
-@testable import CoMLApp
+@testable import AVELA_CML
 import UIKit
 import XCTest
 

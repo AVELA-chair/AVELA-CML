@@ -1,9 +1,9 @@
 // Copyright 2026 Apple Inc. All rights reserved.
 
-@testable import CoMLApp
+@testable import AVELA_CML
 import UIKit
 import XCTest
-@testable import CoMLApp
+@testable import AVELA_CML
 
 final class SampleStorageServiceTests: XCTestCase {
     private let projectID = UUID(uuidString: "7a2ee175-b3f2-4c69-8f7a-5d221c467938")!

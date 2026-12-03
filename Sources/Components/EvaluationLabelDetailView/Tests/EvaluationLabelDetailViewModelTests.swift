@@ -2,7 +2,7 @@
 
 import XCTest
 import Combine
-@testable import CoMLApp
+@testable import AVELA_CML
 
 final class EvaluationLabelDetailViewModelTests: XCTestCase {
 

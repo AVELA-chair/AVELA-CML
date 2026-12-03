@@ -2,7 +2,7 @@
 
 import Foundation
 import XCTest
-@testable import CoMLApp
+@testable import AVELA_CML
 
 final class EvaluationLabelDetailRepositoryTests: XCTestCase {
 

@@ -2,7 +2,7 @@
 
 import Combine
 import XCTest
-@testable import CoMLApp
+@testable import AVELA_CML
 
 @MainActor
 final class SampleDetailViewModelUnitTests: XCTestCase {

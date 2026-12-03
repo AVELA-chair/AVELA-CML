@@ -3,7 +3,7 @@
 
 import Foundation
 import SwiftUI
-@testable import CoMLApp
+@testable import AVELA_CML
 
 #if DEBUG
 

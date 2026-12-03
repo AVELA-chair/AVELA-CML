@@ -1,9 +1,9 @@
 // Copyright 2026 Apple Inc. All rights reserved.
 
-@testable import CoMLApp
+@testable import AVELA_CML
 import UIKit
 import XCTest
-@testable import CoMLApp
+@testable import AVELA_CML
 
 final class ImagesRepositoryTests: XCTestCase {
     private let projectID = UUID(uuidString: "a5955e70-f30e-4593-ba77-3a8947ed30a8")!

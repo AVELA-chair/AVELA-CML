@@ -3,7 +3,7 @@
 import XCTest
 import CoreData
 import UniformTypeIdentifiers
-@testable import CoMLApp
+@testable import AVELA_CML
 
 final class DatabaseStorageServiceTests: XCTestCase {
 

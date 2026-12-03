@@ -2,7 +2,7 @@
 
 import UIKit
 import XCTest
-@testable import CoMLApp
+@testable import AVELA_CML
 
 final class ClassificationImageStreamerTests: XCTestCase {
 

@@ -3,7 +3,7 @@
 import Foundation
 import UIKit
 import XCTest
-@testable import CoMLApp
+@testable import AVELA_CML
 
 @MainActor
 final class ClassificationCameraViewModelTests: XCTestCase {

@@ -12,14 +12,14 @@
 			containerPortal = 1647219B29145EF300ACB4FA /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 164721A229145EF300ACB4FA;
-			remoteInfo = CoMLApp;
+			remoteInfo = "AVELA-CML";
 		};
 		B50754C52EEB846F00F6B09D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 1647219B29145EF300ACB4FA /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 164721A229145EF300ACB4FA;
-			remoteInfo = CoMLApp;
+			remoteInfo = "AVELA-CML";
 		};
 /* End PBXContainerItemProxy section */
 
@@ -37,10 +37,10 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		164721A329145EF300ACB4FA /* ImageCMLApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageCMLApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		164721A329145EF300ACB4FA /* AVELA-CML.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AVELA-CML.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		164721C329145F3C00ACB4FA /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
-		5555E8372F9043F700E064C2 /* ImageCMLAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ImageCMLAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		B50754C12EEB846F00F6B09D /* ImageCMLTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ImageCMLTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5555E8372F9043F700E064C2 /* AVELA-CMLUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AVELA-CMLUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B50754C12EEB846F00F6B09D /* AVELA-CMLTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AVELA-CMLTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -49,7 +49,7 @@
 			membershipExceptions = (
 				"Components/ProjectsGallery/Tests/XCUIApplication+Projects.swift",
 			);
-			target = 5555E8362F9043F700E064C2 /* ImageCMLAppUITests */;
+			target = 5555E8362F9043F700E064C2 /* AVELA-CMLUITests */;
 		};
 		B50754CB2EEB84A800F6B09D /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -112,7 +112,7 @@
 				StorageServices/SampleStorageService/Tests/SampleStorageServiceTests.swift,
 				TestConfiguration.swift,
 			);
-			target = 164721A229145EF300ACB4FA /* ImageCMLApp */;
+			target = 164721A229145EF300ACB4FA /* AVELA-CML */;
 		};
 		B50754CD2EEB84AC00F6B09D /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -159,15 +159,15 @@
 				StorageServices/SampleStorageService/Tests/SampleStorageServiceTests.swift,
 				TestConfiguration.swift,
 			);
-			target = B50754C02EEB846F00F6B09D /* ImageCMLTests */;
+			target = B50754C02EEB846F00F6B09D /* AVELA-CMLTests */;
 		};
 		B50755092EEB896D00F6B09D /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				"ImageCMLApp-Info.plist",
+				"AVELA-CMLApp-Info.plist",
 				Info.plist,
 			);
-			target = 164721A229145EF300ACB4FA /* ImageCMLApp */;
+			target = 164721A229145EF300ACB4FA /* AVELA-CML */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -219,9 +219,9 @@
 		164721A429145EF300ACB4FA /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				164721A329145EF300ACB4FA /* ImageCMLApp.app */,
-				B50754C12EEB846F00F6B09D /* ImageCMLTests.xctest */,
-				5555E8372F9043F700E064C2 /* ImageCMLAppUITests.xctest */,
+				164721A329145EF300ACB4FA /* AVELA-CML.app */,
+				B50754C12EEB846F00F6B09D /* AVELA-CMLTests.xctest */,
+				5555E8372F9043F700E064C2 /* AVELA-CMLUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -236,9 +236,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		164721A229145EF300ACB4FA /* ImageCMLApp */ = {
+		164721A229145EF300ACB4FA /* AVELA-CML */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 164721B129145EF400ACB4FA /* Build configuration list for PBXNativeTarget "ImageCMLApp" */;
+			buildConfigurationList = 164721B129145EF400ACB4FA /* Build configuration list for PBXNativeTarget "AVELA-CML" */;
 			buildPhases = (
 				1647219F29145EF300ACB4FA /* Sources */,
 				164721A029145EF300ACB4FA /* Frameworks */,
@@ -254,16 +254,16 @@
 				B50755042EEB896D00F6B09D /* Supporting Files */,
 				B507550C2EEB898C00F6B09D /* Preview Content */,
 			);
-			name = ImageCMLApp;
+			name = AVELA-CML;
 			packageProductDependencies = (
 			);
 			productName = CoML;
-			productReference = 164721A329145EF300ACB4FA /* ImageCMLApp.app */;
+			productReference = 164721A329145EF300ACB4FA /* AVELA-CML.app */;
 			productType = "com.apple.product-type.application";
 		};
-		5555E8362F9043F700E064C2 /* ImageCMLAppUITests */ = {
+		5555E8362F9043F700E064C2 /* AVELA-CMLUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5555E83D2F9043F700E064C2 /* Build configuration list for PBXNativeTarget "ImageCMLAppUITests" */;
+			buildConfigurationList = 5555E83D2F9043F700E064C2 /* Build configuration list for PBXNativeTarget "AVELA-CMLUITests" */;
 			buildPhases = (
 				5555E8332F9043F700E064C2 /* Sources */,
 				5555E8342F9043F700E064C2 /* Frameworks */,
@@ -277,16 +277,16 @@
 			fileSystemSynchronizedGroups = (
 				5555E8382F9043F700E064C2 /* CoMLAppUITests */,
 			);
-			name = ImageCMLAppUITests;
+			name = AVELA-CMLUITests;
 			packageProductDependencies = (
 			);
 			productName = CoMLAppUITests;
-			productReference = 5555E8372F9043F700E064C2 /* ImageCMLAppUITests.xctest */;
+			productReference = 5555E8372F9043F700E064C2 /* AVELA-CMLUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
-		B50754C02EEB846F00F6B09D /* ImageCMLTests */ = {
+		B50754C02EEB846F00F6B09D /* AVELA-CMLTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = B50754C72EEB846F00F6B09D /* Build configuration list for PBXNativeTarget "ImageCMLTests" */;
+			buildConfigurationList = B50754C72EEB846F00F6B09D /* Build configuration list for PBXNativeTarget "AVELA-CMLTests" */;
 			buildPhases = (
 				B50754BD2EEB846F00F6B09D /* Sources */,
 				B50754BE2EEB846F00F6B09D /* Frameworks */,
@@ -297,11 +297,11 @@
 			dependencies = (
 				B50754C62EEB846F00F6B09D /* PBXTargetDependency */,
 			);
-			name = ImageCMLTests;
+			name = AVELA-CMLTests;
 			packageProductDependencies = (
 			);
 			productName = CoMLTests;
-			productReference = B50754C12EEB846F00F6B09D /* ImageCMLTests.xctest */;
+			productReference = B50754C12EEB846F00F6B09D /* AVELA-CMLTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
@@ -327,7 +327,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 1647219E29145EF300ACB4FA /* Build configuration list for PBXProject "ImageCML" */;
+			buildConfigurationList = 1647219E29145EF300ACB4FA /* Build configuration list for PBXProject "AVELA-CML" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -359,9 +359,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				164721A229145EF300ACB4FA /* ImageCMLApp */,
-				B50754C02EEB846F00F6B09D /* ImageCMLTests */,
-				5555E8362F9043F700E064C2 /* ImageCMLAppUITests */,
+				164721A229145EF300ACB4FA /* AVELA-CML */,
+				B50754C02EEB846F00F6B09D /* AVELA-CMLTests */,
+				5555E8362F9043F700E064C2 /* AVELA-CMLUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -417,12 +417,12 @@
 /* Begin PBXTargetDependency section */
 		5555E83C2F9043F700E064C2 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 164721A229145EF300ACB4FA /* ImageCMLApp */;
+			target = 164721A229145EF300ACB4FA /* AVELA-CML */;
 			targetProxy = 5555E83B2F9043F700E064C2 /* PBXContainerItemProxy */;
 		};
 		B50754C62EEB846F00F6B09D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 164721A229145EF300ACB4FA /* ImageCMLApp */;
+			target = 164721A229145EF300ACB4FA /* AVELA-CML */;
 			targetProxy = B50754C52EEB846F00F6B09D /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -533,8 +533,9 @@
 		164721B229145EF400ACB4FA /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = YES;
-				CODE_SIGN_ENTITLEMENTS = "Supporting Files/ImageCMLApp.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Supporting Files/AVELA-CMLApp.entitlements";
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = "$(MARKETING_VERSION).9999.Debug";
@@ -542,9 +543,8 @@
 				DEVELOPMENT_TEAM = CK9BTV842C;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				INFOPLIST_FILE = "Supporting Files/ImageCMLApp-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "AVELA CML";
+				INFOPLIST_FILE = "Supporting Files/AVELA-CMLApp-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AVELA-CML";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_NSCameraUsageDescription = "This lets you take photos to train a machine learning model.";
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
@@ -554,7 +554,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1;
+				MARKETING_VERSION = 2;
 				PRODUCT_BUNDLE_IDENTIFIER = CML;
 				PRODUCT_NAME = "${TARGET_NAME}";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -570,8 +570,9 @@
 		164721B329145EF400ACB4FA /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_OBJC_WEAK = YES;
-				CODE_SIGN_ENTITLEMENTS = "Supporting Files/ImageCMLApp.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "Supporting Files/AVELA-CMLApp.entitlements";
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -579,9 +580,8 @@
 				DEVELOPMENT_TEAM = CK9BTV842C;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				INFOPLIST_FILE = "Supporting Files/ImageCMLApp-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "AVELA CML";
+				INFOPLIST_FILE = "Supporting Files/AVELA-CMLApp-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AVELA-CML";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_NSCameraUsageDescription = "This lets you take photos to train a machine learning model.";
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
@@ -591,7 +591,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1;
+				MARKETING_VERSION = 2;
 				PRODUCT_BUNDLE_IDENTIFIER = CML;
 				PRODUCT_NAME = "${TARGET_NAME}";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -641,7 +641,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = CoMLApp;
+				TEST_TARGET_NAME = "AVELA-CML";
 			};
 			name = Debug;
 		};
@@ -677,7 +677,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = CoMLApp;
+				TEST_TARGET_NAME = "AVELA-CML";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -720,7 +720,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ImageCMLApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ImageCMLApp";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AVELA-CML.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AVELA-CML";
 			};
 			name = Debug;
 		};
@@ -757,7 +757,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ImageCMLApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ImageCMLApp";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AVELA-CML.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AVELA-CML";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -765,7 +765,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		1647219E29145EF300ACB4FA /* Build configuration list for PBXProject "ImageCML" */ = {
+		1647219E29145EF300ACB4FA /* Build configuration list for PBXProject "AVELA-CML" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				164721AF29145EF400ACB4FA /* Debug */,
@@ -774,7 +774,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		164721B129145EF400ACB4FA /* Build configuration list for PBXNativeTarget "ImageCMLApp" */ = {
+		164721B129145EF400ACB4FA /* Build configuration list for PBXNativeTarget "AVELA-CML" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				164721B229145EF400ACB4FA /* Debug */,
@@ -783,7 +783,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		5555E83D2F9043F700E064C2 /* Build configuration list for PBXNativeTarget "ImageCMLAppUITests" */ = {
+		5555E83D2F9043F700E064C2 /* Build configuration list for PBXNativeTarget "AVELA-CMLUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5555E83E2F9043F700E064C2 /* Debug */,
@@ -792,7 +792,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		B50754C72EEB846F00F6B09D /* Build configuration list for PBXNativeTarget "ImageCMLTests" */ = {
+		B50754C72EEB846F00F6B09D /* Build configuration list for PBXNativeTarget "AVELA-CMLTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				B50754C82EEB846F00F6B09D /* Debug */,

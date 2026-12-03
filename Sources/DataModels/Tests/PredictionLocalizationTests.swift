@@ -1,8 +1,8 @@
 // Copyright 2026 Apple Inc. All rights reserved.
 
-@testable import CoMLApp
+@testable import AVELA_CML
 import XCTest
-@testable import CoMLApp
+@testable import AVELA_CML
 
 final class PredictionLocalizationTests: XCTestCase {
     func testLocalizedPredictionFormatting() {

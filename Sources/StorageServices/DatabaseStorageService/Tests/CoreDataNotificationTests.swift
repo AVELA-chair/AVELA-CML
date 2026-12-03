@@ -2,7 +2,7 @@
 
 import XCTest
 import CoreData
-@testable import CoMLApp
+@testable import AVELA_CML
 import UniformTypeIdentifiers
 
 final class CoreDataNotificationTests: XCTestCase {

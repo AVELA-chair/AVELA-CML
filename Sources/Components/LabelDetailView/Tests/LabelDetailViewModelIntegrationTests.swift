@@ -2,7 +2,7 @@
 
 import Combine
 import Foundation
-@testable import CoMLApp
+@testable import AVELA_CML
 import XCTest
 
 @MainActor

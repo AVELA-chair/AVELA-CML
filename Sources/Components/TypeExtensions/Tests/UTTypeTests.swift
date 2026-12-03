@@ -2,7 +2,7 @@
 
 import XCTest
 import UniformTypeIdentifiers
-@testable import CoMLApp
+@testable import AVELA_CML
 
 final class UTTypeTests: XCTestCase {
     func testFileNameExtensionForPNGIsPNG() throws {

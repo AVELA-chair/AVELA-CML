@@ -2,7 +2,7 @@
 
 import XCTest
 import UniformTypeIdentifiers
-@testable import CoMLApp
+@testable import AVELA_CML
 
 @MainActor
 final class DataExportBundleTests: XCTestCase {

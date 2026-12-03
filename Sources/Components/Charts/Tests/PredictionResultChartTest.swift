@@ -1,6 +1,6 @@
 // Copyright 2026 Apple Inc. All rights reserved.
 
-@testable import CoMLApp
+@testable import AVELA_CML
 import XCTest
 
 final class PredictionResultChartTest: XCTestCase {
